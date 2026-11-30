@@ -1,12 +1,13 @@
 {
-  "name": "DANUWA-MD",
+  "name": "DINUWA-BOT",
   "version": "1.0.0",
   "description": "A Powerfull Whatsapp Bot",
   "main": "index.js",
+  
   "scripts": {
     "start": "pm2 start index.js --deep-monitoring --attach --name DANUWA-MD",
-    "stop": "pm2 stop DANUWA-MD",
-    "restart": "pm2 restart DANUWA-MD"
+    "stop": "pm2 stop DINUWA-BOT",
+    "restart": "pm2 restart DINUWA-BOT"
   },
   "dependencies": {
     "@whiskeysockets/baileys": "^6.7.16",
