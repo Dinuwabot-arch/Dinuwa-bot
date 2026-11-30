@@ -6,8 +6,8 @@ function convertToBool(text, fault = 'true') {
 }
 module.exports = {
 SESSION_ID: process.env.SESSION_ID || "",
-ALIVE_IMG: process.env.ALIVE_IMG || "https://github.com/DANUWA-MD/DANUWA-MD/blob/main/images/DANUWA-MD.png?raw=true",
-ALIVE_MSG: process.env.ALIVE_MSG || "*Hello👋 DANUWA-MD Is Alive Now😍*",
+ALIVE_IMG: process.env.ALIVE_IMG || "https://github.com/DINUWA-BOT/DINUWA-BOT/blob/main/images/DINUWA-BOT.png?raw=true",
+ALIVE_MSG: process.env.ALIVE_MSG || "*Hello👋 DINUWA-BOT Is Alive Now😍*",
 BOT_OWNER: '94743748401',  // Replace with the owner's phone number
 
 
